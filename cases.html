@@ -1,189 +1,132 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="自動車の修理事例一覧">
-    <title>自動車の修理一覧｜修理記録</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="List of real-world car repair cases, OBD2 DTC diagnostics, and JDM/Kei truck maintenance logs.">
+  <title>Repair Cases | Car Repair Log</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>車直し日記</h1>
-        <nav>
-            <a href="index.html">ホーム</a>
-            <a href="cases.html">修理事例</a>
-            <a href="codes.html">故障コード</a>
-            <a href="about.html">このサイトについて</a>
-        </nav>
-    </header>
 
-    <main>
-        <h2>修理事例一覧</h2>
-        <p>実際に点検・修理した車の記録をまとめています。</p>
+  <header>
+    <h1>Car Repair Log</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="cases.html">Repair Cases</a>
+      <a href="codes.html">DTC Codes</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
-        <article class="case-card" date-search="エクストレイルp1402 エンジン 故障診断">
-            <p class="tag">エンジン・故障診断</p>
-            <h2>
-                <a href="case-p1402.html">エクストレイル p1402 診断記録</a>
-                <img class="case-thumb"
-                src="images/p1402-02.jpg"
-                alt="エクストレイルの診断写真">
-            </h2>
-            <p>故障コードと診断・修理内容の記録</p>
-        </article>
+  <main>
+    <h2>Repair Cases</h2>
+    <p>Records of vehicles actually inspected, diagnosed, and repaired.</p>
 
-        <article class="case-card" date-search="サンバー TT2 4WD 四駆 二駆 ソレノイド 切り替え不良">
-            <p class="tag">駆動系・4WD</p>
-            <h2>
-                 <a href="case-tt2-4wd.html">サンバー TT2 4WD切り替え不良</a>
-                 <img class="case-thumb"
-                 src="images/tt2-4wd-solenoid.jpg"
-                 alt="サンバー4WD切り替え用ソレノイド">
-            </h2>     
-            <p>
-                4WD切り替えが遅れ、数秒後に衝撃が発生。
-                ソレノイド交換で症状が改善した事例。
-            </p>
-            </article>
+    <div class="cases-grid">
+      <article class="case-card" data-search="nissan x-trail p1402 engine diagnostics dtc">
+        <p class="tag">Engine / Diagnostics</p>
+        <h3>
+          <a href="case-p1402.html">Nissan X-Trail – P1402 Diagnostics Log</a>
+        </h3>
+        <img class="case-thumb" src="images/p1402-02.jpg" alt="Nissan X-Trail diagnostic photo">
+        <p>Record of DTC code, diagnostics, and repair details.</p>
+      </article>
 
+      <article class="case-card" data-search="subaru sambar tt2 4wd 2wd solenoid engagement">
+        <p class="tag">Drivetrain / 4WD</p>
+        <h3>
+          <a href="case-tt2-4wd.html">Subaru Sambar TT2 – 4WD Engagement Issue</a>
+        </h3>
+        <img class="case-thumb" src="images/tt2-4wd-solenoid.jpg" alt="Sambar 4WD switching solenoid">
+        <p>Delayed 4WD engagement followed by a jolt a few seconds later. Resolved by replacing the solenoid.</p>
+      </article>
 
-        <article class="case-card" data-search="日産 クリッパー AT シフトロック シフトレバー 操作不能 シフトノブ 摩耗">
-            <p class="tag">駆動系・ATシフト機構</p>
-            <h2>
-                 <a href="case-clipper-shift.html">クリッパー ATシフトロック解除不良</a>
-                <img class="case-thumb"
-                 src="images/clipper-shift-03.jpg"
-                 alt="クリッパーのシフトノブ内部の摩耗箇所">
-            </h2>
-            <p>
-                シフトノブ内部の摩耗による解除不良。
-                芯を肉盛り補修して正常作動を確認した事例。
-            </p>
-        </article>
+      <article class="case-card" data-search="nissan clipper at shift lock lever wear knob">
+        <p class="tag">Drivetrain / AT Shift</p>
+        <h3>
+          <a href="case-clipper-shift.html">Nissan Clipper – AT Shift Lock Release Failure</a>
+        </h3>
+        <img class="case-thumb" src="images/clipper-shift-03.jpg" alt="Worn area inside Clipper shift knob">
+        <p>Release failure due to internal shift knob wear. Built up and repaired the core to restore normal operation.</p>
+      </article>
 
+      <article class="case-card" data-search="daihatsu move la110s upper mount bearing front noise clunk">
+        <p class="tag">Suspension / Noise</p>
+        <h3>
+          <a href="case-la110s-upper-mount.html">Daihatsu Move LA110S – Noise After Upper Mount Replacement</a>
+        </h3>
+        <img class="case-thumb" src="images/la110s-upper-mount.jpg" alt="Daihatsu Move LA110S upper mount">
+        <p>Brought in for a clunking noise while driving. Noise occurred on steering lock after installing customer-supplied aftermarket parts, and was resolved by switching to OEM parts.</p>
+      </article>
 
+      <article class="case-card" data-search="honda acty hh6 coolant loss black overflow tank head gasket">
+        <p class="tag">Engine / Cooling</p>
+        <h3>
+          <a href="case-hh6-coolant.html">Honda Acty HH6 – Coolant Loss Causes</a>
+        </h3>
+        <p>Coolant in the overflow tank turned black. Suspecting exhaust gas intrusion, the head gasket was replaced.</p>
+      </article>
 
-        <article class="case-card" data-search="LA110S ムーヴ アッパーマウント ベアリング フロント 異音 ゴトゴト">
-            <p class="tag">足回り・異音</p>
-            <h2><a href="case-la110s-upper-mount.html">LA110S ムーヴ｜アッパーマウント交換後の異音
-                <img src="images/la110s-upper-mount.jpg"
-                alt="LA110S ムーヴのアッパーマウント"
-                class="case-thumb">
-            </h2>
-            <p>
-                走行中のゴトゴト音で入庫。持ち込み社外部品への交換後、
-                切り返し時に異音が発生。純正部品への交換で解消した事例。
-            </p>
-        </article>
+      <article class="case-card" data-search="honda acty ha4 propeller shaft boot torn grease assembly">
+        <p class="tag">Drivetrain / Propeller Shaft</p>
+        <h3>
+          <a href="case-ha4-propeller.html">Honda Acty HA4 – Torn Propeller Shaft Boot</a>
+        </h3>
+        <img class="case-thumb" src="images/ha4-propeller-01.jpg" alt="Torn propeller shaft boot on Honda Acty HA4">
+        <p>Grease flung out from a torn boot. Replaced as an assembly because individual repair parts were discontinued.</p>
+      </article>
 
+      <article class="case-card" data-search="isuzu elf h5 1993 gauge cluster lamp bulb dead">
+        <p class="tag">Electrical / Gauges</p>
+        <h3>
+          <a href="case-elf-meter-lamp.html">Isuzu Elf (1993) – Instrument Cluster Lamp Repair</a>
+        </h3>
+        <img class="case-thumb" src="images/elf-meter-lamp-01.jpg" alt="Dead instrument cluster lamp">
+        <p>Replaced 2 bulbs because part of the gauge illumination was out. All lights worked normally afterward.</p>
+      </article>
 
-        <article class="case-card" data-search="HH6 アクティバン 冷却水 減る 黒い サブタンク ヘッドガスケット">
-            <p class="tag">エンジン・冷却系統</p>
-             <h3>
-                 <a href="case-hh6-coolant.html">
-                    HH6 アクティバン｜冷却水が減る原因
-                </a>
-            </h3>
-             <p>
-                サブタンクの冷却水が黒く変色。
-                排気ガスの混入を疑い、ヘッドガスケットを交換した事例。
-            </p>
-        </article>
+      <article class="case-card" data-search="rust hole repair bodywork paint body panel">
+        <p class="tag">Bodywork / Paint</p>
+        <h3>
+          <a href="case-rust.html">Rust Hole Repair &amp; Sheet Metal Painting</a>
+        </h3>
+        <img class="case-thumb" src="images/rust-03.jpg" alt="Body panel after rust hole repair">
+        <p>Repair and repainting of body panels perforated by rust.</p>
+      </article>
 
+      <article class="case-card" data-search="subaru sambar tv2 brake sticking caliper overhaul drag">
+        <p class="tag">Brakes</p>
+        <h3>
+          <a href="case-tv2-caliper.html">Subaru Sambar Van TV2 – Brake Dragging</a>
+        </h3>
+        <p>Wheel was stiff and hard to turn by hand. Overhauled the front caliper and replaced the caliper seal kit.</p>
+      </article>
 
+      <article class="case-card" data-search="audi a3 headlight washer cover front bumper repair">
+        <p class="tag">Bodywork / Paint</p>
+        <h3>
+          <a href="case-audi-a3.html">Audi A3 – Headlight Washer Cover &amp; Bumper Repair</a>
+        </h3>
+        <p>Replaced the headlight washer cover and performed partial repair on the front bumper.</p>
+      </article>
 
-        <article class="case-card" data-search="HA4 アクティ プロペラシャフト ブーツ破れ グリス飛散 ASSY交換">
-            <p class="tag">駆動系・プロペラシャフト</p>
-            <h3>
-                <a href="case-ha4-propeller.html">
-                    HA4 アクティ｜プロペラシャフトのブーツ破れ
-                </a>
-            </h3>
-            <img src="images/ha4-propeller-01.jpg"
-            alt="HA4アクティのプロペラシャフトブーツ破損"
-            class="case-thumb">
-            <p>
-                ブーツが破れてグリスが飛散。
-                補修部品の生産終了によりASSY交換した事例。
-            </p>
-        </article>
+      <article class="case-card" data-search="mini excavator radiator coolant leak fan belt">
+        <p class="tag">Cooling System</p>
+        <h3>
+          <a href="case-yumbo-radiater.html">Mini Excavator – Radiator Leak &amp; Fan Belt Replacement</a>
+        </h3>
+        <p>Discovered a coolant leak during battery replacement; replaced the radiator and fan belt.</p>
+      </article>
+    </div>
 
+    <p class="back-home"><a href="index.html">&larr; Back to Home</a></p>
+  </main>
 
-        <article class="case-card" data-search="エルフ H5 メーターランプ 照明 バルブ 不点灯">
-            <p class="tag">電装系・メーター</p>
-            <h3>
-                <a href="case-elf-meter-lamp.html">
-                    H5年式エルフ|メーターランプ不点灯の修理</a>
-                </h3>
-                <img class="case-thumb"
-                src="images/elf-meter-lamp-01.jpg"
-                alt="不点灯になったメーターランプ">
-                <p>
-                    メーター照明の一部が点灯しないため、バルブ2個を交換。
-                    交換後はすべて正常に点灯した事例。
-                </p>
-            </article>
+  <footer>
+    <p>&copy; 2026 Car Repair Log. All rights reserved.</p>
+  </footer>
 
-
-            <article class="case-card" data-search="サビ 錆 穴あき 板金 塗装 ボディ 補修">
-                <p class="tag">板金・塗装</p>
-                <h3>
-                    <a href="case-rust.html">
-                        車のサビで穴が開いたボディを板金補修・塗装</a>
-                </h3>
-                    <img class="case-thumb"
-                    src="images/rust-03.jpg"
-                    alt="サビ穴を補修したボディ">
-                    <p>サビによって穴が開いたボディを補修し、塗装まで行った事例</p>
-            </article>
-
-
-            <article class="case-card" data-search="tv2 サンバーバン ブレーキ固着 キャリパー清掃">
-            <p class="tag">ブレーキ・制動装置</p>
-             <h3>
-                 <a href="case-tv2-caliper.html">
-                    tv2  サンバーバン｜ブレーキの引きずり
-                </a>
-            </h3>
-             <p>
-                タイヤを手で回したとき、重くて回りづらい。
-                フロントキャリパーをオーバーホール、キャリパーキットを交換した事例。
-            </p>
-           </article>
-
-
-        <article class="case-card" data-search="a3 アウディ  ライトウォッシャー フロントバンパー補修">
-         <p class="tag">板金・塗装</p>   
-         <h3>
-             <a href="case-audi-a3.html">
-                アウディA3 ライトウォッシャーカバー交換・バンパー補修
-            </a>
-         </h3>
-         <p>ライトウォッシャーカバー交換とフロントバンパーの部分補修。</p>
-        </article>
-
-
-        <article class="case-card" data-search="ユンボ ラジエーター 水漏れ">
-            <p class="tag">冷却系修理</p>
-            <h3>
-                <a href="case-yumbo-radiater.html">
-                    ユンボ ラジエーター水漏れ修理・ファンベルト交換
-                </a>
-            </h3>
-            <p>バッテリー交換時に水漏れを発見し、ラジエーターとファンベルトを交換。</p>
-        </article>
-
-
-
-
-
-        <p><a href="index.html">← トップページに戻る</a></p>
-    </main>
-
-    <footer>
-        <p>&copy; 車直し日記</p>
-    </footer>
-<script src="search.js"></script>
+  <script src="search.js"></script>
 </body>
 </html>

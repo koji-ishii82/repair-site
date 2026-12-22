@@ -1,133 +1,112 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="自動車修理事例、整備記録サイト">
-    <title>車直し日記</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Real-world car repair logs, OBD2 DTC diagnostic trouble codes, and JDM/Kei truck maintenance guides.">
+  <title>Car Repair Log | Diagnostics &amp; Maintenance Records</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>車直し日記</h1>
-        <nav>
-            <a href="index.html">ホーム</a>
-            <a href="cases.html">修理事例</a>
-            <a href="codes.html">故障コード</a>
-            <a href="about.html">このサイトについて</a>
-        </nav>
-    </header>
+  <header>
+    <h1>Car Repair Log</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="cases.html">Repair Cases</a>
+      <a href="codes.html">DTC Codes</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
-    <main>
-        <section class="hero">
-            <h2>直した車の記録</h2>
-            <p>故障診断・修理方法</p>
+  <main>
+    <section class="hero">
+      <h2>Car Repair Records</h2>
+      <p>Diagnostics, OBD2 Codes &amp; Repair Guides</p>
 
-            <form action="cases.html" method="get">
-                <input
-                   type="cearch"
-                   name="q"
-                   placeholder="車種・故障コードで検索">
-                   
-                   <button type="submit">検索</button>
-            </form>
-        </section>
-        <section>
-            <h2>新着の修理事例</h2>
+      <form action="cases.html" method="get" role="search">
+        <input
+          type="search"
+          name="q"
+          placeholder="Search by make, model, or DTC code (e.g. P1402)"
+          aria-label="Search repair cases">
+        <button type="submit">Search</button>
+      </form>
+    </section>
 
-            <article class="case-card">
-                <p class="tag">エンジン・故障診断</p>
-                <h3>
-                    <a href="case-p1402.html">エクストレイルP1402 診断記録</a>
-                </h3>
-                <p>故障コードと実際の点検・修理結果</p>
-            </article>
+    <section class="latest-cases">
+      <h2>Latest Repair Cases</h2>
 
-            <article class="case-card" data-search="サンバー TT2 4WD ソレノイド">
-                <p class="tag">駆動系・4WD</p>
-                <h3>
-                    <a href="case-tt2-4wd.html">サンバー TT2 4WD切り替え不良</a>
-                </h3>
-                <p> 4WD切り替えの遅れと衝撃。
-                    ソレノイド交換で改善した事例。</p>
-            </article>
+      <article class="case-card" data-search="nissan x-trail p1402 engine diagnostics dtc">
+        <p class="tag">Engine / Diagnostics</p>
+        <h3>
+          <a href="case-p1402.html">Nissan X-Trail – P1402 Diagnostics Log</a>
+        </h3>
+        <p>DTC code, actual inspection steps, and repair results.</p>
+      </article>
 
-            <article class="case-card" data-search="クリッパー AT シフトロック シフトノブ 摩耗">
-                <p class="tag">駆動系・ATシフト機構</p>
-                <h3>
-                    <a href="case-clipper-shift.html">クリッパー ATシフトロック解除不良 </a>
-                </h3>
-                <p> シフトノブ内部の摩耗による操作不良。
-                    芯を肉盛り補修して正常作動を確認した事例。</p>
-            </article>
+      <article class="case-card" data-search="subaru sambar tt2 4wd solenoid kei truck">
+        <p class="tag">Drivetrain / 4WD</p>
+        <h3>
+          <a href="case-tt2-4wd.html">Subaru Sambar TT2 – 4WD Engagement Issue</a>
+        </h3>
+        <p>Delayed 4WD engagement and shock; resolved by replacing the solenoid.</p>
+      </article>
 
-            <article class="case-card" data-search="LA110S ムーヴ アッパーマウント">
-                <p class="tag">足回り・異音</p>
-                <h3>
-                    <a href="case-la110s-upper-mount.html">LA110S ムーヴ｜フロント異音の修理</a>
-                </h3>
-                <p>社外アッパーマウント交換後に発生した異音事例。</p>
-            </article>
+      <article class="case-card" data-search="nissan clipper at shift lock knob wear kei">
+        <p class="tag">Drivetrain / AT Shift</p>
+        <h3>
+          <a href="case-clipper-shift.html">Nissan Clipper – AT Shift Lock Release Failure</a>
+        </h3>
+        <p>Malfunction caused by internal shift knob wear; built up and repaired the core to restore normal operation.</p>
+      </article>
 
+      <article class="case-card" data-search="daihatsu move la110s upper mount noise suspension">
+        <p class="tag">Suspension / Noise</p>
+        <h3>
+          <a href="case-la110s-upper-mount.html">Daihatsu Move LA110S – Front Suspension Noise Repair</a>
+        </h3>
+        <p>Noise that occurred after replacing aftermarket strut mounts.</p>
+      </article>
 
-            <article class="case-card">
-                <p class="tag">エンジン修理</p>
-                <h3>
-                    <a href="case-hh6-coolant.html">
-                        HH6 アクティバン｜冷却水が減る症状
-                    </a>
-                </h3>
-                <p>
-                    サブタンクの冷却水が黒く変色。
-                    ヘッドガスケット交換を行った修理事例。
-                </p>
-            </article>
+      <article class="case-card" data-search="honda acty hh6 coolant loss head gasket kei van">
+        <p class="tag">Engine Repair</p>
+        <h3>
+          <a href="case-hh6-coolant.html">Honda Acty HH6 – Coolant Loss</a>
+        </h3>
+        <p>Coolant in the overflow tank turned black; repaired by replacing the head gasket.</p>
+      </article>
 
+      <article class="case-card" data-search="honda acty ha4 propeller shaft boot torn assembly">
+        <p class="tag">New / Drivetrain</p>
+        <h3>
+          <a href="case-ha4-propeller.html">Honda Acty HA4 – Torn Propeller Shaft Boot</a>
+        </h3>
+        <p>Grease flung out from a torn boot; replaced as an assembly because individual repair parts were discontinued.</p>
+      </article>
 
-            <article class="case-card">
-                <p class="tag">新着・駆動系</p>
-                <h3>
-                    <a href="case-ha4-propeller.html">
-                        HA4 アクティ｜プロペラシャフトのブーツ破れ
-                    </a>
-                </h3>
-                <p>
-                    ブーツ破損でグリスが飛散。
-                    補修部品が生産終了していたためASSY交換した事例。
-                </p>
-            </article>
+      <article class="case-card" data-search="isuzu elf h5 1993 gauge cluster lamp electrical">
+        <p class="tag">Electrical / Gauges</p>
+        <h3>
+          <a href="case-elf-meter-lamp.html">Isuzu Elf (1993) – Instrument Cluster Lamp Repair</a>
+        </h3>
+        <p>Replaced the dead meter lamp; all gauge illumination restored.</p>
+      </article>
 
+      <article class="case-card" data-search="rust hole repair bodywork paint body panel">
+        <p class="tag">Bodywork / Paint</p>
+        <h3>
+          <a href="case-rust.html">Rust Hole Repair &amp; Sheet Metal Painting</a>
+        </h3>
+        <p>Repair and repainting of body panels perforated by rust.</p>
+      </article>
+    </section>
+  </main>
 
-            <article class="case-card">
-                <p class="tag">電装系・メーター</p>
-                <h3>
-                    <a href="case-elf-meter-lamp.html">
-                        H5年式エルフ|メーターランプ不点灯の修理
-                    </a>
-                </h3>
-                <p>
-                    不点灯になったメーターランプを交換。すべて点灯するようになった事例。
-                </p>
-            </article>
+  <footer>
+    <p>&copy; 2026 Car Repair Log. All rights reserved.</p>
+  </footer>
 
-            <article class="case-card">
-                <p class="tag">板金・塗装</p>   
-                <h3>
-                    <a href="case-rust.html">
-                        車のサビによる穴あき補修・板金塗装
-                    </a>
-                </h3>
-                <p>腐食によって穴が開いたボディの補修・塗装。</p>
-            </article>
-
-
-
-        </section>    
-    </main>
-
-    <footer>
-        <p>&copy; 車直し日記</p>
-    </footer>
-<script src="search.js"></script>
+  <script src="search.js"></script>
 </body>
 </html>

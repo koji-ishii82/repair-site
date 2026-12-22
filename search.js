@@ -1,4 +1,4 @@
-const searchForm = document.querySelector(".search-form");
+const searchForm = document.querySelector('form[role="search"], .search-form');
 
 if (searchForm) {
   searchForm.addEventListener("submit", function (event) {
@@ -10,12 +10,11 @@ if (searchForm) {
       .toLowerCase();
 
     if (keyword === "") {
-      alert("検索キーワードを入力してください");
+      alert("Please enter a search keyword.");
       return;
     }
 
-    window.location.href =
-      "cases.html?q=" + encodeURIComponent(keyword);
+    window.location.href = "cases.html?q=" + encodeURIComponent(keyword);
   });
 }
 
@@ -44,8 +43,8 @@ if (keyword) {
   const message = document.createElement("p");
   message.textContent =
     found > 0
-      ? `「${keyword}」の検索結果：${found}件`
-      : `「${keyword}」に一致する修理事例はありません。`;
+      ? `Search results for "${keyword}": ${found} found.`
+      : `No repair logs found matching "${keyword}".`;
 
   const main = document.querySelector("main");
   if (main) {
